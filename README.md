@@ -63,3 +63,11 @@ customer-churn-prediction/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+
+🔮 Future Scope
+-Improve churn detection using advanced models
+-Hyperparameter tuning
+-Handle class imbalance
+-Add Explainable AI (SHAP)
+-Provide customer retention recommendations
+-Deploy the application on the cloud
